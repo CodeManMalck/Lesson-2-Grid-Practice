@@ -15,13 +15,15 @@ h1 {
 
 .container {
   /* Write your grid container css here */
-
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 300px;
 }
 
 nav {
   background-color: #f0f0f0;
   /* You may need to add some additional css to this grid item */
-
+  grid-column: 4;
+  grid-row: 1 / span 2;
 }
 
 nav li {
